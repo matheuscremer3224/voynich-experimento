@@ -10,8 +10,8 @@ prompts que o agente coordenador escreveu para os agentes auxiliares na Fase 18.
 Para quem quer aprender com eles, o que mais fez diferença:
 - **Regras que impedem o agente de se enganar:** citar só texto real, fixar a chave antes de ler, separar resultado de
   palpite e comparar sempre com um controle embaralhado (prompt 1).
-- **Deixar o agente seguir sozinho depois que o método está definido:** entre as Fases 8 e 17, bastaram mensagens curtas
-  de continuação; o próprio agente escolheu a próxima pergunta a partir do que ficou em aberto.
+- **Deixar o agente seguir sozinho depois que o método está definido:** entre as Fases 8 e 17, eu pedia a continuação
+  e o agente propunha a próxima pergunta, dentro do planejamento inicial.
 - **Uma pergunta só por fase, com critério escrito antes de rodar** (prompts 2 e 3).
 - **Um revisor isolado do raciocínio**, que recebe só as tabelas (prompt 3).
 - **Um plano B explícito**, para o agente não fingir que fez o que não conseguiu (prompts 3 e 4).
