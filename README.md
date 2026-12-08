@@ -19,6 +19,35 @@ Este é um experimento. A pergunta era: até onde um agente de inteligência art
 
 ---
 
+## Em 1 minuto
+
+**O problema.** Um agente de IA escreve uma "tradução" convincente de quase qualquer coisa. O desafio aqui foi montar testes que mostrassem quando ele estava se enganando.
+
+| Pergunta testável | Como foi testada | Resposta |
+|---|---|---|
+| Uma tabela fixa de sílabas lê o texto em alguma de seis línguas? | Texto real × o mesmo texto embaralhado, com textos cifrados de propósito como controle ([Fases 8](docs/fases/fase-08.md) e [9](docs/fases/fase-09.md)) | Não há sinal disso |
+| O texto acompanha os desenhos? | Cores de 112 páginas de plantas × vocabulário ([Fase 11](docs/fases/fase-11.md)) | Não há sinal disso |
+| A cifra Naibbe produz um texto como o do manuscrito? | Código e tabelas do autor, em 5 textos latinos e 2 italianos ([Fase 18](docs/fases/fase-18.md)) | Não |
+| Um gerador sem mensagem imita o texto? | Regras simples, comparadas nas mesmas medidas ([Fases 15](docs/fases/fase-15.md) e 18) | Em boa parte; falha nas palavras que aparecem uma única vez |
+
+![Teste da ordem: em cinco línguas, um texto cifrado de propósito ganha de 33 a 54 pontos sobre o embaralhado; o Voynich ganha de 0,5 a 1,7](docs/graficos/teste-da-ordem.svg)
+
+Nos textos cifrados de propósito, o teste usou a chave verdadeira. Para o alemão, não há controle registrado, então esse resultado é mais fraco que os outros.
+
+![Voynich, gerador sem mensagem, cifra Naibbe e latim comparados em três medidas](docs/graficos/voynich-comparado.svg)
+
+**Veja os números sem baixar nada além do repositório** (só Python 3, sem instalar bibliotecas):
+
+```bash
+git clone https://github.com/matheuscremer3224/voynich-experimento
+cd voynich-experimento
+python3 src/demonstracao.py
+```
+
+O script lê as saídas guardadas em [`results/`](results/), imprime as tabelas e redesenha os dois gráficos. Para refazer os experimentos, veja [Como reproduzir](#como-reproduzir).
+
+---
+
 ## O que é o Manuscrito Voynich, e por que ninguém o leu
 
 É um livro escrito à mão, com cerca de 240 páginas, guardado na Biblioteca Beinecke da Universidade Yale (EUA), sob o código MS 408. O pergaminho foi datado por carbono-14 entre 1404 e 1438. O nome vem de Wilfrid Voynich, o livreiro que o comprou em 1912.
@@ -53,7 +82,7 @@ Cada item abaixo veio de um teste que poderia ter dado o resultado contrário.
 1. **O espaço entre as "palavras" não funciona como numa língua.** Numa língua, o começo e o fim de uma palavra estão ligados entre si. No Voynich, o fim de uma palavra está mais ligado ao começo da *seguinte*. Parece um texto corrido cortado em pedaços do tamanho de sílabas, com uma regra de emenda entre um pedaço e o próximo.
 2. **Um sinal no fim da linha é uma abreviatura de margem.** Palavras terminadas em `-m` aparecem quando falta espaço na margem direita, no lugar de terminações mais longas, como os copistas medievais faziam com abreviaturas.
 3. **Há dois "dialetos" de escrita, e eles coincidem com escribas diferentes.** Não parecem duas línguas. Parecem dois hábitos de grafia.
-4. **Nenhuma tabela de correspondência fixa lê o texto, em seis línguas.** Latim, italiano, alemão, catalão, francês antigo e occitano. O teste tinha força para enxergar uma cifra assim: em textos cifrados de propósito, ele dava uma diferença de 33 a 54 pontos. No Voynich, a diferença nunca passou de 1,7.
+4. **Nenhuma tabela de correspondência fixa lê o texto, em seis línguas.** Latim, italiano, alemão, catalão, francês antigo e occitano. O teste tinha força para enxergar uma cifra assim: em textos cifrados de propósito, ele dava uma diferença de 33 a 54 pontos. No Voynich, a diferença não passou de 1,7 nos testes amplos, com milhares de palavras. Uma página isolada (f78r) chegou a 3,3.
 5. **O texto não acompanha as figuras.** Páginas com plantas parecidas não têm texto parecido. Nenhuma palavra aparece justamente nas páginas com flor azul ou raiz vermelha. O teste acharia uma palavra assim em 86 a 90% das vezes.
 6. **Um gerador com seis regras simples, sem mensagem nenhuma, imita quase tudo o que medimos.** Isso inclui o jeito como as palavras se agrupam em trechos de páginas, desde que o vocabulário do "escriba" mude devagar ao longo da cópia.
 7. **A cifra Naibbe, proposta em 2025, não explica o manuscrito.** Ela foi publicada como capaz de transformar latim em algo parecido com o Voynich. Usamos o código e as tabelas do próprio autor, sem mudar nada. A cifra funciona (cifra e decifra latim com 100% de acerto), mas o texto que ela produz não tem palavras estáveis, nem o vocabulário do manuscrito, nem a ligação entre palavras vizinhas.
