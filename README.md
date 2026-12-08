@@ -121,6 +121,19 @@ Esta seção tem o mesmo peso da anterior. É ela que mostra que os testes podia
 - **Na Fase 18, o critério de decisão escrito antes não tinha poder.** O agente Cético mostrou que a régua também reprovaria o próprio latim sem cifra e até o manuscrito. A conclusão automática foi suspensa e o teste foi refeito com um critério melhor. Na segunda rodada, o Cético achou mais quatro erros nos testes corretivos, e todos foram corrigidos.
 - **O nosso próprio modelo de regras falha numa medida.** Ele produz poucas palavras que aparecem uma única vez, comparado ao manuscrito. Isso está registrado como problema aberto, não escondido.
 
+## Minha hipótese: e se cada parte tiver a sua própria chave?
+
+> Esta é uma hipótese minha (Matheus), **ainda não testada**. Não é um resultado do experimento.
+
+O manuscrito pode ter sido escrito por pessoas diferentes: os estudos da letra identificam cinco escribas. Se cada parte pode ter sido escrita por uma pessoa, cada parte também pode ter sido escrita com uma chave diferente. Nesse caso, procurar uma chave única para o livro inteiro falharia mesmo que houvesse uma mensagem, e seria preciso descobrir qual chave vale para cada trecho.
+
+- **O que já foi testado:** uma chave para cada dialeto (A e B), só com o latim como língua, na [Fase 9](docs/fases/fase-09.md). Não apareceu sinal de mensagem.
+- **O que falta testar:** uma chave para cada seção e para cada escriba. O relatório já reconhece essa brecha: uma notação que mude por página ou por contexto passaria pelos testes sem ser vista.
+- **Como testar:** criar uma chave por parte e comparar cada uma com o texto embaralhado da mesma parte. Antes, conferir se o método acha a chave em trechos de latim cifrado do mesmo tamanho, porque com pouco texto é mais fácil acertar por coincidência.
+- **O que enfraqueceria a hipótese:** nenhuma parte ir melhor que o seu próprio texto embaralhado, num teste que funcione no latim cifrado.
+
+Escribas diferentes não provam chaves diferentes: várias pessoas podem copiar com a mesma chave, ou escrever um texto sem mensagem. Por isso é uma pergunta para a próxima fase, não uma conclusão.
+
 ## Quem fez o quê
 
 **Eu (Matheus Cremer)** fiz o planejamento e dirigi os agentes. Montei os prompts principais com a ajuda de uma conversa separada do Claude (o Orientador), decidi continuar quando o agente dava chances mínimas e, na Fase 18, mudei o processo para dividir o trabalho entre subagentes. Entre as Fases 8 e 17, eu pedia novas tentativas e o agente propunha o próximo teste. Não escrevi nem alterei código.
