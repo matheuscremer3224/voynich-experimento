@@ -123,7 +123,7 @@ Esta seção tem o mesmo peso da anterior. É ela que mostra que os testes podia
 
 ## Quem fez o quê
 
-**Eu (Matheus Cremer)** desenvolvi todo o processo de prompts para obter os melhores resultados da pesquisa e administrei a coordenação dos agentes e subagentes: defini as perguntas, decidi quando continuar, o que testar a seguir e quando discordar de trabalhos anteriores.
+**Eu (Matheus Cremer)** fiz o planejamento e dirigi os agentes. Montei os prompts principais com a ajuda de uma conversa separada do Claude (o Orientador), decidi continuar quando o agente dava chances mínimas e, na Fase 18, mudei o processo para dividir o trabalho entre subagentes. Entre as Fases 8 e 17, eu pedia novas tentativas e o agente propunha o próximo teste. Não escrevi nem alterei código.
 
 **Os agentes de IA (Claude, da Anthropic)** fizeram a análise, o código e os relatórios, sob a minha direção. Cada um teve um papel:
 
@@ -138,6 +138,12 @@ Esta seção tem o mesmo peso da anterior. É ela que mostra que os testes podia
 | **Cético** (subagente) | Recebeu só as tabelas e a conclusão, sem o raciocínio, e tentou derrubá-la. Fez duas rodadas de críticas. |
 
 Todos os prompts estão em [docs/prompts.md](docs/prompts.md).
+
+## Por que o Voynich, e o que eu tirei disso
+
+Não escolhi o Voynich por acreditar que iria decifrá-lo. Escolhi porque é um problema quase impossível, bom para mostrar até onde agentes de IA conseguem analisar e chegar a conclusões cabíveis, mesmo que a conclusão seja o quanto ele é difícil.
+
+O agente dizia que a chance de achar a chave era de cerca de 1%. Discordei de parar ali: com o tipo certo de cifra, um novo experimento poderia encontrar algo. Continuamos testando e a chave não apareceu. O agente estava certo sobre a dificuldade, mas continuar permitiu descartar mais hipóteses com testes.
 
 ## Como reproduzir
 
