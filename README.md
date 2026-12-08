@@ -121,9 +121,9 @@ Esta seção tem o mesmo peso da anterior. É ela que mostra que os testes podia
 - **Na Fase 18, o critério de decisão escrito antes não tinha poder.** O agente Cético mostrou que a régua também reprovaria o próprio latim sem cifra e até o manuscrito. A conclusão automática foi suspensa e o teste foi refeito com um critério melhor. Na segunda rodada, o Cético achou mais quatro erros nos testes corretivos, e todos foram corrigidos.
 - **O nosso próprio modelo de regras falha numa medida.** Ele produz poucas palavras que aparecem uma única vez, comparado ao manuscrito. Isso está registrado como problema aberto, não escondido.
 
-## Minha hipótese: e se cada parte tiver a sua própria chave?
+## Próximo passo (Fase 19): e se cada parte tiver a sua própria chave?
 
-> Esta é uma hipótese minha (Matheus), **ainda não testada**. Não é um resultado do experimento.
+> **Status: planejada, ainda não executada.** Esta é uma hipótese minha (Matheus), não um resultado do experimento. Ela propõe uma explicação para o livro completo ser tão difícil de decifrar.
 
 O manuscrito pode ter sido escrito por pessoas diferentes: os estudos da letra identificam cinco escribas. Se cada parte pode ter sido escrita por uma pessoa, cada parte também pode ter sido escrita com uma chave diferente. Nesse caso, procurar uma chave única para o livro inteiro falharia mesmo que houvesse uma mensagem, e seria preciso descobrir qual chave vale para cada trecho.
 
@@ -132,7 +132,7 @@ O manuscrito pode ter sido escrito por pessoas diferentes: os estudos da letra i
 - **Como testar:** criar uma chave por parte e comparar cada uma com o texto embaralhado da mesma parte. Antes, conferir se o método acha a chave em trechos de latim cifrado do mesmo tamanho, porque com pouco texto é mais fácil acertar por coincidência.
 - **O que enfraqueceria a hipótese:** nenhuma parte ir melhor que o seu próprio texto embaralhado, num teste que funcione no latim cifrado.
 
-Escribas diferentes não provam chaves diferentes: várias pessoas podem copiar com a mesma chave, ou escrever um texto sem mensagem. Por isso é uma pergunta para a próxima fase, não uma conclusão.
+Escribas diferentes não provam chaves diferentes: várias pessoas podem copiar com a mesma chave, ou escrever um texto sem mensagem. Por isso é a pergunta da Fase 19, não uma conclusão.
 
 ## Quem fez o quê
 

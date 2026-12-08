@@ -144,5 +144,13 @@ Na Fase 18 entrou uma linha nova: "a cifra Naibbe original gerou o manuscrito", 
 
 - **O que mudou:** a cifra Naibbe original foi testada e descartada como mecanismo do manuscrito. O agrupamento por trechos deixou de decidir qualquer coisa: cifra e regras chegam a ele, desde que haja deriva.
 - **O que continua em aberto:** um código palavra a palavra ou uma cifra encadeada (em que a escolha de cada palavra depende do fim da anterior). E o defeito do próprio modelo de regras: poucas palavras que aparecem uma única vez.
-- **Próximo passo proposto (Fase 19):** um teste da ligação entre palavras vizinhas, com regra simétrica registrada antes, entre uma cifra encadeada com deriva e o modelo de regras corrigido.
+- **Teste proposto ao fim desta fase (agora previsto para a Fase 20):** um teste da ligação entre palavras vizinhas, com regra simétrica registrada antes, entre uma cifra encadeada com deriva e o modelo de regras corrigido.
 - **Hipótese registrada, não testada:** as figuras podem ter sido feitas para despistar os leitores (sugestão do usuário). Um dado é compatível com ela: os rótulos não se ligam ao texto da própria página mais do que o acaso. Ele é igualmente compatível com texto gerado por regras.
+
+## Fase 19 – Uma chave para cada parte (próximo passo)
+
+*Hipótese do Matheus. Planejada, ainda não executada.*
+
+- **Pergunta:** existe alguma parte do manuscrito que uma chave só dela leia melhor do que o acaso?
+- **Por que agora:** se partes do livro podem ter sido escritas por pessoas diferentes, também podem ter chaves diferentes. Os testes até aqui usaram uma chave única ou uma por dialeto.
+- **Plano:** veja [Próximo passo no README](README.md#próximo-passo-fase-19-e-se-cada-parte-tiver-a-sua-própria-chave).
