@@ -21,6 +21,10 @@ PYTHONHASHSEED=0 python3 fase1.py ZL.txt split > saida_fase1.txt
 
 Os scripts gravam as suas saídas na pasta em que rodam (os da Fase 18, em `results/fase-18/`).
 
+## Demonstração rápida
+
+`python3 src/demonstracao.py`, na raiz do repositório, lê as saídas já guardadas em `results/`, imprime os números principais e redesenha os gráficos de `docs/graficos/`. Não precisa de dados externos nem de bibliotecas. Ele não refaz os experimentos.
+
 ## O que precisa de quê
 
 | Precisa de | Fases |
