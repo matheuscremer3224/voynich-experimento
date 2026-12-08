@@ -30,7 +30,7 @@ Cada termo técnico usado no projeto, explicado em uma ou duas frases, em ordem 
 
 **Cifra.** Um método de esconder uma mensagem trocando letras ou pedaços de texto por outros símbolos, segundo regras.
 
-**Cifra encadeada.** Cifra em que a escolha da grafia de um pedaço depende do pedaço anterior. Não foi testada; é candidata para a Fase 19.
+**Cifra encadeada.** Cifra em que a escolha da grafia de um pedaço depende do pedaço anterior. Não foi testada; é candidata para a Fase 20.
 
 **Cifra homofônica.** Cifra em que uma mesma letra pode ser escrita de vários jeitos, para confundir quem conta letras.
 
